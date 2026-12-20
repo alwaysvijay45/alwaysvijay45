@@ -1,16 +1,13 @@
-## Hi there 👋
+# Ajjarapu Vijay Kumar
 
-<!--
-**alwaysvijay45/alwaysvijay45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Student | Full-Stack Developer
 
-Here are some ideas to get you started:
+Final-year B.Tech CSE student specializing in Artificial Intelligence and Machine Learning. I build practical web applications, backend APIs, and machine learning projects with Python and Django.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🟢 Open to work** — Full-Stack, Software Developer, and AI/ML internship opportunities.
+
+[🌐 Portfolio](https://alwaysvijay45.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/a-vijaykumar2006) · [🐙 GitHub](https://github.com/alwaysvijay45)
+
+### Skills
+
+Python · Django · Machine Learning · TensorFlow · Keras · Scikit-learn · MySQL · REST APIs
